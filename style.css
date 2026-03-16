@@ -1,0 +1,67 @@
+
+/* 사진 */
+img{
+  width:400px;
+  border-radius:100%;
+  display:block;
+  margin:20px auto;
+}
+
+/* 글자 색 정렬 */
+h1{
+    color: rgb(0, 149, 255);
+}
+
+h2{
+    color: royalblue;
+}
+.point{
+    color: cornflowerblue;
+    font-weight: 600;
+}
+
+.tilt{
+    color:rgb(71, 92, 94);
+    font-style: italic;
+}
+
+.last{
+    color: blue;
+}
+
+/* 글자들 다 가운데 정렬 */
+body{
+  text-align:center;
+}
+
+ul{
+  display:inline-block;
+  text-align:left;
+}
+
+ol{
+  display:inline-block;
+  text-align:left;
+}
+
+/* 스크롤 */
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background-image: url("star\ 3.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 밑줄제거 */
+a{
+    text-decoration: none;
+}
+
+/* 글자 간격 띄움 */
+a{
+  margin-right:17px;
+}
